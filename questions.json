@@ -1,0 +1,232 @@
+{
+  "heading": "Paperfolding",
+  "topics": [
+    {
+      "heading": "Paperfolding",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "After folding the transparent sheet at the dotted line, what shape or pattern will be visible?<br><img width='30%' src='./assests/images/question/55.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/56.jpg" },
+            { "image": "./assests/images/option/57.jpg"  },
+            { "image": "./assests/images/option/58.jpg"  },
+            { "image": "./assests/images/option/59.jpg"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 2,
+          "question": "If you fold the transparent sheet along the dotted line, how will the shape appear?<br><img width='30%' src='./assests/images/question/60.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/61.jpg" },
+            { "image": "./assests/images/option/62.jpg"  },
+            { "image": "./assests/images/option/63.jpg"  },
+            { "image": "./assests/images/option/64.jpg"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 3,
+          "question": "If you fold the transparent sheet along the dotted line, how will the shape appear?<br><img width='30%' src='./assests/images/question/65.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/66.jpg" },
+            { "image": "./assests/images/option/67.jpg"  },
+            { "image": "./assests/images/option/68.jpg"  },
+            { "image": "./assests/images/option/69.jpg"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 4,
+          "question": "What will be the resulting pattern when the transparent sheet is folded along the dotted line?<br><img width='30%' src='./assests/images/question/70.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/71.jpg" },
+            { "image": "./assests/images/option/72.jpg"  },
+            { "image": "./assests/images/option/73.jpg"  },
+            { "image": "./assests/images/option/74.jpg"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 5,
+          "question": "How will the design look once the transparent sheet is folded along the marked dotted line?<br><img width='30%' src='./assests/images/question/75.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/76.jpg" },
+            { "image": "./assests/images/option/77.jpg"  },
+            { "image": "./assests/images/option/78.jpg"  },
+            { "image": "./assests/images/option/79.jpg"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 6,
+          "question": "Based on the folding and hole-punching instructions, which of the given options correctly represents the final unfolded pattern?<br><img width='45%' src='./assests/images/question/80.jpg'>",
+          "options": [
+             { "text": "1" },
+            { "text": "2"  },
+            { "text": "3"  },
+            { "text": "4"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 7,
+          "question": "If you fold a circle paper twice and create holes of the given shapes, what pattern will be formed upon unfolding?<br><img width='45%' src='./assests/images/question/81.jpg'>",
+          "options": [
+            { "text": "1" },
+            { "text": "2"  },
+            { "text": "3"  },
+            { "text": "4"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "When the transparent paper is folded along the dotted line, which one of the given figures will correctly show the appearance?<br><img width='30%' src='./assests/images/question/82.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/83.jpg" },
+            { "image": "./assests/images/option/84.jpg"  },
+            { "image": "./assests/images/option/85.jpg"  },
+            { "image": "./assests/images/option/86.jpg"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 9,
+          "question": " If the transparent sheet shown is folded along the dotted line, identify which of the following figures will be formed.<br><img width='30%' src='./assests/images/question/86.jpg'>",
+          "options": [
+            { "image": "./assests/images/option/87.jpg" },
+            { "image": "./assests/images/option/88.jpg"  },
+            { "image": "./assests/images/option/89.jpg"  },
+            { "image": "./assests/images/option/90.jpg"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 10,
+          "question": "If you fold the transparent sheet along the dotted line, how will the shape appear?<br><img width='45%' src='./assests/images/question/5.png'>",
+          "options": [
+            { "image": "./assests/images/option/17.png" },
+            { "image": "./assests/images/option/18.png"  },
+            { "image": "./assests/images/option/19.png"  },
+            { "image": "./assests/images/option/20.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 11,
+          "question": "What will be the resulting pattern when the transparent sheet is folded along the dotted line?<br><img width='45%' src='./assests/images/question/6.png'>",
+          "options": [
+            { "image": "./assests/images/option/21.png" },
+            { "image": "./assests/images/option/22.png"  },
+            { "image": "./assests/images/option/23.png"  },
+            { "image": "./assests/images/option/24.png"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "If you fold the transparent sheet along the dotted line, how will the shape appear?<br><img width='45%' src='./assests/images/question/7.png'>",
+          "options": [
+            { "image": "./assests/images/option/25.png" },
+            { "image": "./assests/images/option/26.png"  },
+            { "image": "./assests/images/option/27.png"  },
+            { "image": "./assests/images/option/28.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 13,
+          "question": "After folding the transparent sheet at the dotted line, what shape or pattern will be visible?<br><img width='45%' src='./assests/images/question/8.png'>",
+          "options": [
+            { "image": "./assests/images/option/29.png" },
+            { "image": "./assests/images/option/30.png"  },
+            { "image": "./assests/images/option/31.png"  },
+            { "image": "./assests/images/option/32.png"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 14,
+          "question": "How will the design look once the transparent sheet is folded along the marked dotted line?<br><img width='55%' src='./assests/images/question/9.png'>",
+          "options": [
+            { "image": "./assests/images/option/33.png" },
+            { "image": "./assests/images/option/34.png"  },
+            { "image": "./assests/images/option/35.png"  },
+            { "image": "./assests/images/option/36.png"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 15,
+          "question": "If the paper is folded as per the diagram and specific shapes are punched out, what pattern will appear when the paper is unfolded?<br><img width='55%' src='./assests/images/question/10.png'>",
+          "options": [
+            { "image": "./assests/images/option/37.png" },
+            { "image": "./assests/images/option/38.png"  },
+            { "image": "./assests/images/option/39.png"  },
+            { "image": "./assests/images/option/40.png"  }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 16,
+          "question": "If you fold a circle paper twice and create holes of the given shapes, what pattern will be formed upon unfolding?<br><img width='45%' src='./assests/images/question/11.png'>",
+          "options": [
+            { "image": "./assests/images/option/41.png" },
+            { "image": "./assests/images/option/42.png"  },
+            { "image": "./assests/images/option/43.png"  },
+            { "image": "./assests/images/option/44.png"  }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 17,
+          "question": "After following the given folding steps and making the indicated cuts, how will the final unfolded design appear?<br><img width='55%' src='./assests/images/question/12.png'>",
+          "options": [
+            { "image": "./assests/images/option/45.png" },
+            { "image": "./assests/images/option/46.png"  },
+            { "image": "./assests/images/option/47.png"  },
+            { "image": "./assests/images/option/48.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 18,
+          "question": "If the paper is folded as per the diagram and specific shapes are punched out, what pattern will appear when the paper is unfolded?<br><img width='55%' src='./assests/images/question/13.png'>",
+          "options": [
+            { "image": "./assests/images/option/49.png" },
+            { "image": "./assests/images/option/50.png"  },
+            { "image": "./assests/images/option/51.png"  },
+            { "image": "./assests/images/option/52.png"  }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 19,
+          "question": "What will the final pattern look like after folding the paper as shown and making the given holes?<br><img width='55%' src='./assests/images/question/14.png'>",
+          "options": [
+            { "image": "./assests/images/option/53.png" },
+            { "image": "./assests/images/option/54.png"  },
+            { "image": "./assests/images/option/55.png"  },
+            { "image": "./assests/images/option/56.png"  }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 20,
+          "question": "Based on the folding and hole-punching instructions, which of the given options correctly represents the final unfolded pattern?<br><img width='55%' src='./assests/images/question/15.png'>",
+          "options": [
+            { "image": "./assests/images/option/57.png" },
+            { "image": "./assests/images/option/58.png"  },
+            { "image": "./assests/images/option/59.png"  },
+            { "image": "./assests/images/option/60.png"  }
+          ],
+          "answer": 0
+        }
+      ]
+      
+      
+    }
+  ]
+}
